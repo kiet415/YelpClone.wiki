@@ -8,3 +8,14 @@
 | name            | str       | not null              |
 | password_digest | str       | not null              |
 | session_token   | str       | not_null, unique      |
+
+## Business
+| id           | int   | not null, primary key |
+|--------------|-------|-----------------------|
+| name         | str   | not null              |
+| location     | str   | not null              |
+| ratings      | float | not null              |
+| phone_number | str   | not null, unique      |
+| website      | str   | not null, unique      |
+| open_hours   | str   | not null              |
+| amenities    | str   | not null              |
