@@ -2,9 +2,9 @@ Welcome to the YelpClone wiki!
 
 # Yelp Proposal
 
-[Yelp Heroku] ()
+[Yelp Heroku] 
 
-+ [MVP List] (mvp-list)
++ [MVP List](https://github.com/kiet415/YelpClone/wiki/MVP-List)
 + [Schema] (schema)
 + [Backend Routes](https://github.com/kiet415/YelpClone/wiki/Backend-Routes)
 + [Sample State] (sample-state)
