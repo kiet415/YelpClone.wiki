@@ -22,4 +22,4 @@
 * GET /api/ratings/:id - returns a rating
 * POST /api/ratings - creates a business
 * PATCH /api/ratings/:id - edit a business
-* DELETE /api/ratings/:id - remove a chirp
+* DELETE /api/ratings/:id - remove a business
