@@ -1,4 +1,4 @@
-# Functionality & MVPSs
+# Functionality & MVPS
 * Be able to sign up and log in and have a user profile.
 * Able to search for businesses depending on title
 * Be able to click on businesses and view their page.
