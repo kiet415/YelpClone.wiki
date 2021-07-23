@@ -6,7 +6,7 @@ Welcome to the YelpClone wiki!
 
 + [MVP List] (mvp-list)
 + [Schema] (schema)
-+ [Routes] routes)
++ [Backend Routes](https://github.com/kiet415/YelpClone/wiki/Backend-Routes)
 + [Sample State] (sample-state)
 + [Component Hierarchy] (component-hierarchy)
 + [Wireframes] (wireframes)
