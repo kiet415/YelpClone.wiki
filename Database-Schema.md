@@ -20,3 +20,13 @@
 | website      | str       | not null, unique      |
 | open_hours   | str       | not null              |
 | amenities    | str       | not null              |
+
+## Reviews
+| Column Name   | Data Type | Details               |
+|---------------|-----------|-----------------------|
+| id            | int       | not null, primary key |
+| body          | str       | not null              |
+| ratings       | float     | not null              |
+| user_id       | int       | not null, foreign key |
+| restaurant_id | int       | not null, foreign key |
+| date          | str       | not null              |
