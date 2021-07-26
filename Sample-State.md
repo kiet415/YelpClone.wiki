@@ -18,7 +18,7 @@ entities: {
       phone_number: '(123)456-7689',
       website: 'chipotle.com',
       open_hours: 'Mon 10am-10pm, Tues 10am - 8pm',
-     amenities: 'Delivery, Takeout, Accepts Credit Card, Accepts Apple Pay',
+      amenities: 'Delivery, Takeout, Accepts Credit Card, Accepts Apple Pay',
     },
    
   },
