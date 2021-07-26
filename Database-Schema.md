@@ -8,6 +8,8 @@
 | name            | str       | not null              |
 | password_digest | str       | not null              |
 | session_token   | str       | not_null, unique      |
+* index on username, unique: true
+* index on email, unique: true
 
 ## Business
 | Column Name  | Data Type | Details               |
@@ -28,5 +30,8 @@
 | body          | str       | not null              |
 | ratings       | float     | not null              |
 | user_id       | int       | not null, foreign key |
-| restaurant_id | int       | not null, foreign key |
+| business_id   | int       | not null, foreign key |
 | date          | str       | not null              |
+
+* user_id references users
+* restaurant_id references business
