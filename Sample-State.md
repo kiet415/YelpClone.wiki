@@ -23,7 +23,7 @@ entities: {
    
   },
   reviews: {
-  	1: {
+    1: {
     	id: 1,
     	body: 'This restaurant was good',
     	rating: '4',
@@ -31,5 +31,14 @@ entities: {
     	restaurant_id: 1,
     	date: '01/01/2021',
     }
-  }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    review: ["Rating can't be blank"], ["Body of the review can't be blank"]
+  },
+  session: { currentUserId: 1 }
+
 }
