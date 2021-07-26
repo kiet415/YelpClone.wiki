@@ -1,6 +1,6 @@
 # Database Schema
 
-## Users
+## `users`
 | Column Name     | Data Type | Details               |
 |-----------------|-----------|-----------------------|
 | id              | int       | not null, primary key |
@@ -11,7 +11,7 @@
 * index on username, unique: true
 * index on email, unique: true
 
-## Business
+## business
 | Column Name  | Data Type | Details               |
 |--------------|-----------|-----------------------|
 | id           | int       | not null, primary key |
@@ -23,7 +23,7 @@
 | open_hours   | str       | not null              |
 | amenities    | str       | not null              |
 
-## Reviews
+## reviews
 | Column Name   | Data Type | Details               |
 |---------------|-----------|-----------------------|
 | id            | int       | not null, primary key |
