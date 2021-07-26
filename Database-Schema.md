@@ -11,7 +11,7 @@
 * index on username, unique: true
 * index on email, unique: true
 
-## business
+## `business`
 | Column Name  | Data Type | Details               |
 |--------------|-----------|-----------------------|
 | id           | int       | not null, primary key |
@@ -23,14 +23,14 @@
 | open_hours   | str       | not null              |
 | amenities    | str       | not null              |
 
-## reviews
+## `reviews`
 | Column Name   | Data Type | Details               |
 |---------------|-----------|-----------------------|
 | id            | int       | not null, primary key |
 | body          | str       | not null              |
 | ratings       | float     | not null              |
-| user_id       | int       | not null, foreign key |
-| business_id   | int       | not null, foreign key |
+| `user_id`     | int       | not null, foreign key |
+| `business_id` | int       | not null, foreign key |
 | date          | str       | not null              |
 
 * user_id references users
