@@ -1,6 +1,6 @@
 Welcome to the Kelp (Yelp clone) wiki!
 
-# Kelp Proposal
+# Kelp Design Documents
 
 [Kelp Heroku] 
 
