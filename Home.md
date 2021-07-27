@@ -1,8 +1,8 @@
-Welcome to the YelpClone wiki!
+Welcome to the Kelp (Yelp clone) wiki!
 
-# Yelp Proposal
+# Kelp Proposal
 
-[Yelp Heroku] 
+[Kelp Heroku] 
 
 + [MVP List](https://github.com/kiet415/YelpClone/wiki/MVP-List)
 + [Schema](https://github.com/kiet415/YelpClone/wiki/Database-Schema)
