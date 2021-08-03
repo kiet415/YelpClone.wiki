@@ -17,7 +17,7 @@
 | id           | int       | not null, primary key |
 | name         | str       | not null              |
 | location     | str       | not null              |
-| ratings      | float     | not null              |
+| rating       | float     | not null              |
 | phone_number | str       | not null, unique      |
 | website      | str       | not null, unique      |
 | open_hours   | str       | not null              |
@@ -28,7 +28,7 @@
 |---------------|-----------|-----------------------|
 | id            | int       | not null, primary key |
 | body          | str       | not null              |
-| ratings       | float     | not null              |
+| rating        | float     | not null              |
 | `user_id`     | int       | not null, foreign key |
 | `business_id` | int       | not null, foreign key |
 | date          | str       | not null              |
