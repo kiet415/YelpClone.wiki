@@ -13,9 +13,9 @@ Kelp, a Yelp clone, is an application that allows users to view information abou
 * Users can search by title for business or category.
 ## 5. Be able to click on businesses and view their page. (2 days)
 * Users can view the businesses' page.
-## 6. Be able to get directions from Google Map. (2 days)
-* Displays a map of the location of the business.
-* Can click to get directions to get there.
+## 6. Be able to add photos and reviews to the business. (4 days)
+* Can add photos that goes to S3 and displays.
+* Can add reviews and displays to the business page
 ## 7. Be able to click for other users. (2 days)
 * Can click on users by seeing their reviews left behind.
 ## 8. Production README(0.5 days)
